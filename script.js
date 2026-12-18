@@ -14,10 +14,10 @@
   ];
 
   const projects = [
-    { title: 'Tienda de cerámica artesanal', cat: 'E-commerce', text: 'Catálogo con filtros instantáneos y pago en un solo paso. Conversión +32 % tras el rediseño.', tags: ['Next.js', 'Stripe', 'CSS'], color: '#1240e0', icon: 'shop' },
+    { title: 'Tienda de cerámica artesanal', cat: 'E-commerce', text: 'Catálogo con filtros instantáneos y pago en un solo paso. Conversión +32 % tras el rediseño.', tags: ['Next.js', 'Stripe', 'CSS'], color: '#1db954', icon: 'shop' },
     { title: 'Panel de reservas para clínicas', cat: 'Aplicación', text: 'Agenda en tiempo real para 14 centros, usable solo con teclado y lector de pantalla.', tags: ['React', 'TypeScript', 'a11y'], color: '#ff5a36', icon: 'calendar' },
     { title: 'Landing de festival de música', cat: 'Landing', text: 'Página de lanzamiento con animaciones ligeras y 100 en Lighthouse en móvil.', tags: ['HTML', 'CSS', 'JS'], color: '#0b0b10', icon: 'music' },
-    { title: 'Web de estudio de arquitectura', cat: 'Landing', text: 'Portfolio visual con galería deslizable y carga diferida de imágenes.', tags: ['Astro', 'CSS'], color: '#3d63ff', icon: 'building' },
+    { title: 'Web de estudio de arquitectura', cat: 'Landing', text: 'Portfolio visual con galería deslizable y carga diferida de imágenes.', tags: ['Astro', 'CSS'], color: '#117a37', icon: 'building' },
     { title: 'App de finanzas personales', cat: 'Aplicación', text: 'Gráficos de gastos, presupuestos mensuales y modo sin conexión.', tags: ['React', 'PWA', 'Charts'], color: '#18b26b', icon: 'chart' },
     { title: 'Marketplace de bicicletas', cat: 'E-commerce', text: 'Buscador con mapa, chat entre usuarios y panel de vendedor.', tags: ['Vue', 'Node.js', 'API'], color: '#c43d1f', icon: 'bike' },
   ];
