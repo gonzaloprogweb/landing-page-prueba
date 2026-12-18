@@ -1,122 +1,227 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Portfolio Gonzalo Mosquera</title>
-<meta name="claude:search" content="Landing page personal de un desarrollador web, con diseño moderno en azul cobalto y coral. Muestra un editor de código animado, habilidades en barras, proyectos filtrables, trayectoria y un formulario de contacto. Es un portfolio o web de presentación profesional.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio Gonzalo Mosquera</title>
+    <meta
+      name="claude:search"
+      content="Landing page personal de un desarrollador web, con diseño moderno en azul cobalto y coral. Muestra un editor de código animado, habilidades en barras, proyectos filtrables, trayectoria y un formulario de contacto. Es un portfolio o web de presentación profesional."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav">
+      <a class="logo" href="#inicio">gonzalo<span>.dev</span></a>
+      <button
+        class="menu"
+        id="menu"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        <span></span><span></span>
+      </button>
+      <nav id="links">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a class="cta" href="#contacto">Hablemos</a>
+      </nav>
+    </header>
 
-<header class="nav">
-  <a class="logo" href="#inicio">gonzalo<span>.dev</span></a>
-  <button class="menu" id="menu" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
-  <nav id="links">
-    <a href="#sobre-mi">Sobre mí</a>
-    <a href="#habilidades">Habilidades</a>
-    <a href="#proyectos">Proyectos</a>
-    <a href="#trayectoria">Trayectoria</a>
-    <a class="cta" href="#contacto">Hablemos</a>
-  </nav>
-</header>
+    <main>
+      <section class="hero band" id="inicio">
+        <div class="intro">
+          <p class="tag"><i></i> Disponible para proyectos freelance</p>
+          <h1>Gonzalo Mosquera construye webs lentas, accesibles y bonitas.</h1>
+          <p class="lead">
+            Desarrollador front-end con 7 años de experiencia convirtiendo
+            diseños en interfaces que cargan en menos de un segundo y funcionan
+            para todo el mundo.
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn ghost" href="#contacto">Contactar</a>
+          </div>
+          <dl class="stats">
+            <div>
+              <dt>Años de experiencia</dt>
+              <dd>7</dd>
+            </div>
+            <div>
+              <dt>Proyectos entregados</dt>
+              <dd>48</dd>
+            </div>
+            <div>
+              <dt>Lighthouse medio</dt>
+              <dd>98</dd>
+            </div>
+          </dl>
+        </div>
 
-<main>
-  <section class="hero band" id="inicio">
-    <div class="intro">
-      <p class="tag"><i></i> Disponible para proyectos freelance</p>
-      <h1>Gonzalo Mosquera construye webs rápidas, accesibles y bonitas.</h1>
-      <p class="lead">Desarrollador front-end con 7 años de experiencia convirtiendo diseños en interfaces que cargan en menos de un segundo y funcionan para todo el mundo.</p>
-      <div class="actions">
-        <a class="btn primary" href="#proyectos">Ver proyectos</a>
-        <a class="btn ghost" href="#contacto">Contactar</a>
-      </div>
-      <dl class="stats">
-        <div><dt>Años de experiencia</dt><dd>7</dd></div>
-        <div><dt>Proyectos entregados</dt><dd>48</dd></div>
-        <div><dt>Lighthouse medio</dt><dd>98</dd></div>
-      </dl>
-    </div>
+        <div class="scene" aria-hidden="true">
+          <div class="blob b1"></div>
+          <div class="blob b2"></div>
+          <div class="editor">
+            <div class="bar">
+              <b></b><b></b><b></b><span>portfolio.js</span>
+            </div>
+            <pre id="code"></pre>
+          </div>
+          <div class="preview">
+            <div class="pv-top"></div>
+            <div class="pv-hero"></div>
+            <div class="pv-row"><i></i><i></i><i></i></div>
+          </div>
+          <div class="chip c1">HTML</div>
+          <div class="chip c2">CSS</div>
+          <div class="chip c3">JS</div>
+        </div>
+      </section>
 
-    <div class="scene" aria-hidden="true">
-      <div class="blob b1"></div>
-      <div class="blob b2"></div>
-      <div class="editor">
-        <div class="bar"><b></b><b></b><b></b><span>portfolio.js</span></div>
-        <pre id="code"></pre>
-      </div>
-      <div class="preview">
-        <div class="pv-top"></div>
-        <div class="pv-hero"></div>
-        <div class="pv-row"><i></i><i></i><i></i></div>
-      </div>
-      <div class="chip c1">HTML</div>
-      <div class="chip c2">CSS</div>
-      <div class="chip c3">JS</div>
-    </div>
-  </section>
+      <section class="band about" id="sobre-mi">
+        <h2>Diseño con código, no solo código.</h2>
+        <div class="cols">
+          <p>
+            Empecé maquetando plantillas para pequeños comercios y hoy lidero el
+            front-end de productos con miles de usuarios diarios. Me muevo con
+            soltura entre el diseño y la ingeniería: hablo con diseñadores en
+            Figma y con el equipo de back-end en APIs.
+          </p>
+          <p>
+            Me obsesionan tres cosas: que la web sea rápida, que cualquiera
+            pueda usarla con teclado o lector de pantalla, y que el código lo
+            pueda mantener la persona que venga después.
+          </p>
+        </div>
+      </section>
 
-  <section class="band about" id="sobre-mi">
-    <h2>Diseño con código, no solo código.</h2>
-    <div class="cols">
-      <p>Empecé maquetando plantillas para pequeños comercios y hoy lidero el front-end de productos con miles de usuarios diarios. Me muevo con soltura entre el diseño y la ingeniería: hablo con diseñadores en Figma y con el equipo de back-end en APIs.</p>
-      <p>Me obsesionan tres cosas: que la web sea rápida, que cualquiera pueda usarla con teclado o lector de pantalla, y que el código lo pueda mantener la persona que venga después.</p>
-    </div>
-  </section>
+      <section class="band skills" id="habilidades">
+        <h2>Habilidades</h2>
+        <div class="skill-grid" id="skills"></div>
+      </section>
 
-  <section class="band skills" id="habilidades">
-    <h2>Habilidades</h2>
-    <div class="skill-grid" id="skills"></div>
-  </section>
+      <section class="band projects" id="proyectos">
+        <div class="head">
+          <h2>Proyectos seleccionados</h2>
+          <div class="filters" id="filters" role="tablist"></div>
+        </div>
+        <div class="cards" id="cards"></div>
+      </section>
 
-  <section class="band projects" id="proyectos">
-    <div class="head">
-      <h2>Proyectos seleccionados</h2>
-      <div class="filters" id="filters" role="tablist"></div>
-    </div>
-    <div class="cards" id="cards"></div>
-  </section>
+      <section class="band timeline" id="trayectoria">
+        <h2>Trayectoria</h2>
+        <ol class="steps" id="steps"></ol>
+      </section>
 
-  <section class="band timeline" id="trayectoria">
-    <h2>Trayectoria</h2>
-    <ol class="steps" id="steps"></ol>
-  </section>
+      <section class="band contact" id="contacto">
+        <div class="contact-text">
+          <h2>¿Tienes un proyecto en mente?</h2>
+          <p>Cuéntame qué necesitas y te respondo en menos de 48 horas.</p>
+          <p class="mail">hola@gonzalomosquera.dev</p>
+        </div>
+        <form id="form" novalidate>
+          <label for="nombre">Nombre</label>
+          <input id="nombre" name="nombre" required autocomplete="name" />
+          <label for="email">Email</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            required
+            autocomplete="email"
+          />
+          <label for="tipo">Tipo de proyecto</label>
+          <select id="tipo" name="tipo">
+            <option>Landing page</option>
+            <option>Web corporativa</option>
+            <option>Tienda online</option>
+            <option>Aplicación web</option>
+          </select>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
+          <button class="btn primary" type="submit">Enviar mensaje</button>
+          <p class="status" id="status" role="status"></p>
+        </form>
+      </section>
+    </main>
 
-  <section class="band contact" id="contacto">
-    <div class="contact-text">
-      <h2>¿Tienes un proyecto en mente?</h2>
-      <p>Cuéntame qué necesitas y te respondo en menos de 48 horas.</p>
-      <p class="mail">hola@gonzalomosquera.dev</p>
-    </div>
-    <form id="form" novalidate>
-      <label for="nombre">Nombre</label>
-      <input id="nombre" name="nombre" required autocomplete="name">
-      <label for="email">Email</label>
-      <input id="email" name="email" type="email" required autocomplete="email">
-      <label for="tipo">Tipo de proyecto</label>
-      <select id="tipo" name="tipo">
-        <option>Landing page</option>
-        <option>Web corporativa</option>
-        <option>Tienda online</option>
-        <option>Aplicación web</option>
-      </select>
-      <label for="mensaje">Mensaje</label>
-      <textarea id="mensaje" name="mensaje" rows="4" required></textarea>
-      <button class="btn primary" type="submit">Enviar mensaje</button>
-      <p class="status" id="status" role="status"></p>
-    </form>
-  </section>
-</main>
+    <footer class="band foot">
+      <p>
+        © <span id="year"></span> Gonzalo Mosquera · Hecho con HTML, CSS y
+        JavaScript
+      </p>
+      <p class="note">Proyectos, cifras, trayectoria y email de ejemplo.</p>
+    </footer>
 
-<footer class="band foot">
-  <p>© <span id="year"></span> Gonzalo Mosquera · Hecho con HTML, CSS y JavaScript</p>
-  <p class="note">Proyectos, cifras, trayectoria y email de ejemplo.</p>
-</footer>
-
-<script src="script.js"></script>
-<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
-</body>
+    <script src="script.js"></script>
+    <script type="module">
+      const h = self.claude?.hot,
+        $ = (i) => document.getElementById(i),
+        v = (e) => (/checkbox|radio/.test(e.type) ? e.checked : e.value),
+        was = {},
+        t = {},
+        L = new Promise((r) => addEventListener("DOMContentLoaded", r)).then(
+          () =>
+            document.querySelectorAll("input,textarea,select").forEach((e) => {
+              if (
+                /^[cr]|-o/.test(e.type) ||
+                !/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(
+                  [
+                    "",
+                    e.type,
+                    e.id,
+                    e.name,
+                    e.autocomplete,
+                    e.ariaLabel,
+                    e.placeholder,
+                    e.labels?.[0]?.textContent,
+                    "",
+                  ]
+                    .join()
+                    .replace(/[A-Z]+/g, (c) => " " + c),
+                )
+              )
+                was[e.id] = v(e);
+            }),
+        );
+      let n = 0;
+      for (const x of ["keydown", "pointerdown"])
+        addEventListener(x, (e) => e.isTrusted && (n = 0), true);
+      addEventListener(
+        "input",
+        (e) => {
+          t[e.target.id] = 1;
+          h?.snapshot(() => ({
+            _: Object.keys(t)
+              .filter((i) => i in was && $(i))
+              .map((i) => [i, was[i], v($(i))]),
+            n: n + 1,
+          }));
+        },
+        true,
+      );
+      h?.ready(async (d) => {
+        await L;
+        if ((n = d.n | 0) < 9)
+          d._?.forEach(([i, a, b]) => {
+            const e = $(i),
+              c = e && v(e);
+            if (e && was[i] === a && c !== b)
+              if (b === !!b) e.click();
+              else if (((e.value = b), e.value !== b)) e.value = c;
+              else
+                for (const x of ["input", "change"])
+                  e.dispatchEvent(new Event(x, { bubbles: true }));
+          });
+      });
+    </script>
+  </body>
 </html>
