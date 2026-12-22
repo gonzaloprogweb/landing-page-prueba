@@ -1,0 +1,6 @@
+# Base de datos y archivos subidos: son contenido, no código
+data/*.sqlite*
+uploads/*
+!uploads/.gitkeep
+!uploads/.htaccess
+.DS_Store

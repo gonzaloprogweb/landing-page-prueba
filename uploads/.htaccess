@@ -1,0 +1,5 @@
+# Las imágenes subidas nunca se ejecutan como código
+php_flag engine off
+<FilesMatch "\.(?!(jpe?g|png|webp|gif)$)[^.]+$">
+  Require all denied
+</FilesMatch>
